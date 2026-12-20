@@ -1,16 +1,9 @@
 <div align="center">
 
-```text
-███████╗██╗   ██╗██████╗ ███████╗██████╗     ██████╗ ███████╗██████╗ ███████╗    ██████╗ ██████╗  ██████╗ ███████╗
-██╔════╝██║   ██║██╔══██╗██╔════╝██╔══██╗    ██╔══██╗██╔════╝██╔══██╗██╔════╝    ██╔══██╗██╔══██╗██╔═══██╗██╔════╝
-███████╗██║   ██║██████╔╝█████╗  ██████╔╝    ██████╔╝█████╗  ██████╔╝█████╗      ██████╔╝██████╔╝██║   ██║███████╗
-╚════██║██║   ██║██╔═══╝ ██╔══╝  ██╔══██╗    ██╔═══╝ ██╔══╝  ██╔═══╝ ██╔══╝      ██╔══██╗██╔══██╗██║   ██║╚════██║
-███████║╚██████╔╝██║     ███████╗██║  ██║    ██║     ███████╗██║     ███████╗    ██████╔╝██║  ██║╚██████╔╝███████║
-╚══════╝ ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═╝    ╚═╝     ╚══════╝╚═╝     ╚══════╝    ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚══════╝
-```
+<!-- Title -->
+<img src="assets/super-pepe-bros-logo.svg" alt="Super Pepe Bros. RL" width="900">
 
-# Super Pepe Bros. RL
-
+<!-- Subtitle -->
 _An experimental 2D platformer for reinforcement learning research_
 
 [![Python](https://img.shields.io/badge/Python-Python%203-3776AB?labelColor=181825&style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -98,30 +91,35 @@ The simulation is designed to be independent of rendering so that training can r
 
 ```text
 super-pepe-bros/
-├── src/
-│   ├── engine/
-│   ├── environment/
-│   ├── perception/
-│   ├── agents/
-│   ├── gameplay/
-│   └── rendering/
-├── levels/
-├── assets/
-├── configs/
-├── experiments/
-├── notebooks/
-├── tests/
-├── docs/
-│   └── es/
+├── assets/                         # Original graphics and branding
+│   ├── super-pepe-bros-logo.svg     # README banner (rendered wordmark)
+│   └── super-pepe-bros-banner.txt   # Original ASCII-style text
+├── src/                            # Game and learning implementation
+│   ├── engine/                     # Simulation, physics and collisions
+│   ├── environment/                # Gymnasium environment contract
+│   ├── perception/                 # Local observations and discretization
+│   ├── agents/                     # Baseline, Q-Learning and DQN policies
+│   ├── gameplay/                   # Game modes and controllers
+│   └── rendering/                  # Pygame graphics and input
+├── levels/                         # Original training and held-out levels
+├── configs/                        # Environment and experiment settings
+├── experiments/                    # Training and evaluation entry points
+├── notebooks/                      # Executed academic notebooks and analysis
+├── tests/                          # Unit and integration tests
+├── specs/                          # Specifications, plans and tasks
+├── references/                     # Public research references and context
+├── docs/                           # Technical and development documentation
+│   └── es/                         # Spanish documentation
 │       └── README.md
-├── specs/
-├── .github/
+├── scripts/                        # Project utilities and validation scripts
+├── .github/                        # Templates and automation
+├── AGENTS.md                       # Development agent instructions (planned)
 ├── .gitignore
 ├── LICENSE
 └── README.md
 ```
 
-Only the initial documentation and Git configuration are present at this stage. The remaining directories will be created as their components are implemented.
+The initial documentation, branding assets in `assets/`, and Git configuration are present. The remaining planned directories and files will be added as their components are implemented.
 
 ## Experimental methodology
 

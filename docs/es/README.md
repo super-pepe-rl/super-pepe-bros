@@ -1,16 +1,9 @@
 <div align="center">
 
-```text
-███████╗██╗   ██╗██████╗ ███████╗██████╗     ██████╗ ███████╗██████╗ ███████╗    ██████╗ ██████╗  ██████╗ ███████╗
-██╔════╝██║   ██║██╔══██╗██╔════╝██╔══██╗    ██╔══██╗██╔════╝██╔══██╗██╔════╝    ██╔══██╗██╔══██╗██╔═══██╗██╔════╝
-███████╗██║   ██║██████╔╝█████╗  ██████╔╝    ██████╔╝█████╗  ██████╔╝█████╗      ██████╔╝██████╔╝██║   ██║███████╗
-╚════██║██║   ██║██╔═══╝ ██╔══╝  ██╔══██╗    ██╔═══╝ ██╔══╝  ██╔═══╝ ██╔══╝      ██╔══██╗██╔══██╗██║   ██║╚════██║
-███████║╚██████╔╝██║     ███████╗██║  ██║    ██║     ███████╗██║     ███████╗    ██████╔╝██║  ██║╚██████╔╝███████║
-╚══════╝ ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═╝    ╚═╝     ╚══════╝╚═╝     ╚══════╝    ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚══════╝
-```
+<!-- Title -->
+<img src="../../assets/super-pepe-bros-logo.svg" alt="Super Pepe Bros. RL" width="900">
 
-# Super Pepe Bros. RL
-
+<!-- Subtitle -->
 _Videojuego de plataformas 2D y entorno experimental de aprendizaje por refuerzo_
 
 [![Python](https://img.shields.io/badge/Python-Python%203-3776AB?labelColor=181825&style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -98,30 +91,35 @@ La simulación estará desacoplada del renderizado, permitiendo el entrenamiento
 
 ```text
 super-pepe-bros/
-├── src/
-│   ├── engine/
-│   ├── environment/
-│   ├── perception/
-│   ├── agents/
-│   ├── gameplay/
-│   └── rendering/
-├── levels/
-├── assets/
-├── configs/
-├── experiments/
-├── notebooks/
-├── tests/
-├── docs/
-│   └── es/
+├── assets/                         # Recursos visuales propios e identidad
+│   ├── super-pepe-bros-logo.svg     # Banner del README (logotipo renderizado)
+│   └── super-pepe-bros-banner.txt   # Banner ASCII original en texto
+├── src/                            # Implementación del juego y aprendizaje
+│   ├── engine/                     # Simulación, física y colisiones
+│   ├── environment/                # Contrato del entorno Gymnasium
+│   ├── perception/                 # Observaciones locales y discretización
+│   ├── agents/                     # Políticas inicial, Q-Learning y DQN
+│   ├── gameplay/                   # Modos de juego y controladores
+│   └── rendering/                  # Gráficos y controles Pygame
+├── levels/                         # Niveles originales de entrenamiento y prueba
+├── configs/                        # Configuraciones del entorno y experimentos
+├── experiments/                    # Entradas de entrenamiento y evaluación
+├── notebooks/                      # Notebooks académicos ejecutados y análisis
+├── tests/                          # Pruebas unitarias y de integración
+├── specs/                          # Especificaciones, planes y tareas
+├── references/                     # Referencias públicas y contexto de investigación
+├── docs/                           # Documentación técnica y de desarrollo
+│   └── es/                         # Documentación en español
 │       └── README.md
-├── specs/
-├── .github/
+├── scripts/                        # Utilidades y scripts de validación
+├── .github/                        # Plantillas y automatizaciones
+├── AGENTS.md                       # Instrucciones para agentes (planificado)
 ├── .gitignore
 ├── LICENSE
 └── README.md
 ```
 
-Actualmente solo existen la documentación inicial y la configuración Git. Los directorios restantes se crearán a medida que se implementen los componentes.
+Actualmente existen la documentación inicial, el directorio `assets/` con el banner y la configuración Git. Los demás directorios y archivos planificados se incorporarán a medida que se implementen sus componentes.
 
 ## Metodología experimental
 
